@@ -1,5 +1,3 @@
-## AWS (Production) Deploy Instructions
-
 # Launch AWS Instance
 * Create a keypair
 * Go to "Launch Instance" button
