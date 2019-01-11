@@ -33,3 +33,4 @@
 * First make the directory `sudo mkdir -p /var/www/edurange && cd /var/www/edurange && sudo chown edurange: .`
 * Then do a git clone `sudo -u edurange -H git clone git://github.com/edurange/edurange-server .`
 * Make sure when you `su` to the edurange user you use a login shell, you can do it like so `sudo -u edurange -H bash -l`
+* Assets like images, client side scripts, and stylesheets must be precompiled before running edurange. Do this by running `bundle exec rake assets:precompile RAILS_ENV=production AWS_REGION=... AWS_ACCESS_KEY_ID=... AWS_SECRET_ACCESS_KEY=... DEVISE_SECRET_KEY=...` Unfortunately, this is because these environment variables are required to be set in order to run the assets:precompile rake tast.
