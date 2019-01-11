@@ -37,6 +37,9 @@
 * Assets like images, client side scripts, and stylesheets must be precompiled before running edurange. Do this by running `bundle exec rake assets:precompile RAILS_ENV=production AWS_REGION=... AWS_ACCESS_KEY_ID=... AWS_SECRET_ACCESS_KEY=... DEVISE_SECRET_KEY=...` Unfortunately, this is because these environment variables are required to be set in order to run the assets:precompile rake tast.
 * Start the delayed jobs background process. `RAILS_ENV=production AWS_REGION=... AWS_ACCESS_KEY_ID=... AWS_SECRET_ACCESS_KEY=... DEVISE_SECRET_KEY=... ./delayed_job_start`
 
+# Data import
+
+You may want to import data from an existing deployment of `edurange-server.` You will need to supply `./db/production.sqlite3` and the contents of `data/production`
 
 # Sources
 * [Installing Ruby](https://www.phusionpassenger.com/library/walkthroughs/deploy/ruby/ownserver/nginx/oss/install_language_runtime.html)
