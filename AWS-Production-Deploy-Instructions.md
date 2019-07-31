@@ -1,3 +1,4 @@
+**IMPORTANT:** _This process has been largely automated in the project [edurange-deploy](https://github.com/edurange/edurange-deploy)_. This guide is still useful as context as to what that process is doing.
 
 # Launch AWS Instance
 * Create a keypair
