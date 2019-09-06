@@ -5,3 +5,7 @@ Instead of maintaining our own, we could look into these alternatives which migh
 
 * [terraform](https://www.terraform.io/docs/providers/aws/index.html)
 * docker-compose
+
+To explore these possibilities:
+* [ssh inception implemented in terraform.](https://github.com/edurange/terraform_ssh_inception).
+* [ssh inception implemented in docker/docker compose](https://github.com/edurange/docker_ssh_inception)
