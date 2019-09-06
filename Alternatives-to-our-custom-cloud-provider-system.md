@@ -7,5 +7,9 @@ Instead of maintaining our own, we could look into these alternatives which migh
 * docker-compose
 
 To explore these possibilities:
-* [ssh inception implemented in terraform.](https://github.com/edurange/terraform_ssh_inception).
+* [ssh inception implemented in terraform](https://github.com/edurange/terraform_ssh_inception).
 * [ssh inception implemented in docker/docker compose](https://github.com/edurange/docker_ssh_inception)
+
+unsolved problems:
+* tying together the state of the external system (eg terraform/sshinception/whatever's view of the world) with our state.
+  - we currently show the user the state of each "instance" but if an instance is entirely defined within a third party tool, how/should we expose those internals to the user.
